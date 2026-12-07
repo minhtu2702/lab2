@@ -1,0 +1,42 @@
+/* Banner */
+.banner-img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.banner-caption {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+
+@media (max-width: 768px) {
+  .banner-img {
+    height: 220px;
+  }
+
+  .banner-caption h3 {
+    font-size: 18px;
+  }
+
+  .banner-caption p {
+    font-size: 13px;
+    margin-bottom: 0;
+  }
+}
+
+/* Section title */
+.section-title {
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+/* Movie card */
+.movie-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.movie-card {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
